@@ -4,9 +4,9 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-2. 💪 Opened PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-3. 🎉 Merged PR [#7](https://github.com/jonatan5524/gcp-rss-tldr/pull/7) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-4. 💪 Opened PR [#7](https://github.com/jonatan5524/gcp-rss-tldr/pull/7) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-5. 🎉 Merged PR [#6](https://github.com/jonatan5524/gcp-rss-tldr/pull/6) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+1. 🎉 Merged PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+2. 💪 Opened PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+3. 🎉 Merged PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+4. 💪 Opened PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+5. 🎉 Merged PR [#7](https://github.com/jonatan5524/gcp-rss-tldr/pull/7) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
 <!--END_SECTION:activity-->
