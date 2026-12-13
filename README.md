@@ -4,9 +4,9 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-2. 💪 Opened PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-3. 🎉 Merged PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-4. 💪 Opened PR [#8](https://github.com/jonatan5524/gcp-rss-tldr/pull/8) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
-5. 🎉 Merged PR [#7](https://github.com/jonatan5524/gcp-rss-tldr/pull/7) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+1. 🗣 Commented on [#3154](https://github.com/grpc/grpc-node/issues/3154#issuecomment-7671160644) in [grpc/grpc-node](https://github.com/grpc/grpc-node)
+2. ❗ Opened issue [#68249](https://github.com/nodejs/node/issues/68249) in [nodejs/node](https://github.com/nodejs/node)
+3. ❗ Opened issue [#3154](https://github.com/grpc/grpc-node/issues/3154) in [grpc/grpc-node](https://github.com/grpc/grpc-node)
+4. 🎉 Merged PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
+5. 💪 Opened PR [#9](https://github.com/jonatan5524/gcp-rss-tldr/pull/9) in [jonatan5524/gcp-rss-tldr](https://github.com/jonatan5524/gcp-rss-tldr)
 <!--END_SECTION:activity-->
